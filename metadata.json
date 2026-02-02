@@ -1,0 +1,8 @@
+{
+  "name": "Método Corte",
+  "description": "Uma página de vendas profissional e de alta conversão para o curso Método Corte, focada em edição de vídeo, redes sociais e marketing digital.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
